@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HYDERABADI.COM - The City Is Yours</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- GAME HUD -->
+    <div id="hud">
+
+        <h1>🌆 HYDERABADI</h1>
+        <p>THE CITY IS YOURS</p>
+
+        <div>📍 <span id="location">Hyderabad City</span></div>
+
+        <div>💰 <span id="cash">PAISA: ₹50,000,000</span></div>
+
+        <div>🚗 <span id="mode">WALKING</span></div>
+
+        <div>⭐ Level: <span id="level">1</span></div>
+
+        <div>XP: <span id="xp">0</span></div>
+
+        <div id="mission">
+            Mission: Explore Hyderabad
+        </div>
+
+    </div>
+
+
+    <!-- GAME BUTTONS -->
+    <div id="buttons">
+
+        <button id="vehicleBtn">
+            🚗 Enter / Exit
+        </button>
+
+        <button id="shopBtn">
+            🏪 Shop
+        </button>
+
+        <button id="saveBtn">
+            💾 Save Game
+        </button>
+
+        <button id="loadBtn">
+            📂 Load Game
+        </button>
+
+        <button id="weatherBtn">
+            🌧️ Weather
+        </button>
+
+    </div>
+
+
+    <!-- NOTIFICATION -->
+    <div id="notice"></div>
+
+
+    <!-- MINI MAP -->
+    <canvas id="map" width="130" height="130"></canvas>
+
+
+    <!-- KEYBOARD CONTROLS -->
+    <div id="controls">
+
+        <b>W A S D</b> - Move / Drive<br>
+
+        <b>F</b> - Enter / Exit Vehicle<br>
+
+        <b>SHIFT</b> - Speed Boost<br>
+
+        <b>SPACE</b> - Jump<br>
+
+        <b>`</b> - Cheat Codes<br>
+
+        <b>B</b> - Open Shop<br>
+
+        <b>ESC</b> - Close Shop
+
+    </div>
+
+
+    <!-- SHOP -->
+    <div id="shop">
+
+        <div class="shopbox">
+
+            <h2>🏪 HYDERABAD SHOP</h2>
+
+            <p id="shopcash">
+                PAISA: ₹50,000,000
+            </p>
+
+            <button data-buy="car">
+                🚗 Buy Car - ₹10,000
+            </button>
+
+            <button data-buy="bike">
+                🏍️ Buy Bike - ₹5,000
+            </button>
+
+            <button data-buy="auto">
+                🛺 Buy Auto - ₹2,500
+            </button>
+
+            <button id="upgradeBtn">
+                ⚡ Speed Upgrade - ₹500
+            </button>
+
+            <button id="closeShop">
+                ❌ CLOSE SHOP
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- THREE.JS GAME -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

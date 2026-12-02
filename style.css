@@ -1,0 +1,228 @@
+
+/* =================================
+   HYDERABADI.COM - MAIN CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+}
+
+/* GAME HUD */
+
+#hud {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.78);
+    padding: 18px;
+    border: 1px solid #f59e0b;
+    border-radius: 12px;
+    min-width: 230px;
+    line-height: 1.8;
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.25);
+}
+
+#hud h1 {
+    color: #fbbf24;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+#hud p {
+    color: #d1d5db;
+    font-size: 11px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+#mission {
+    color: #facc15;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+/* BUTTONS */
+
+#buttons {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 12px 17px;
+    border-radius: 8px;
+    background: #f59e0b;
+    color: #111827;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #fcd34d;
+    transform: scale(1.04);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* GAME NOTICE */
+
+#notice {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    background: rgba(0, 0, 0, 0.85);
+    color: #facc15;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    pointer-events: none;
+}
+
+/* MINIMAP */
+
+#map {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 150px;
+    height: 150px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #f59e0b;
+    border-radius: 12px;
+    z-index: 10;
+}
+
+/* CONTROLS */
+
+#controls {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #374151;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #e5e7eb;
+}
+
+#controls b {
+    color: #fbbf24;
+}
+
+/* SHOP BACKGROUND */
+
+#shop {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+/* SHOP BOX */
+
+.shopbox {
+    width: 90%;
+    max-width: 400px;
+    background: #1f2937;
+    border: 2px solid #f59e0b;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.3);
+}
+
+.shopbox h2 {
+    color: #fbbf24;
+    margin-bottom: 15px;
+}
+
+.shopbox p {
+    color: #22c55e;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.shopbox button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    #hud {
+        top: 8px;
+        left: 8px;
+        padding: 10px;
+        min-width: 175px;
+        font-size: 11px;
+    }
+
+    #hud h1 {
+        font-size: 18px;
+    }
+
+    #buttons {
+        top: 8px;
+        right: 8px;
+        gap: 5px;
+    }
+
+    #buttons button {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    #controls {
+        bottom: 8px;
+        left: 8px;
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    #map {
+        width: 110px;
+        height: 110px;
+        right: 8px;
+        bottom: 8px;
+    }
+
+    #notice {
+        top: 180px;
+        width: 90%;
+        font-size: 12px;
+    }
+}
